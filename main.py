@@ -8,7 +8,7 @@ UTF-8 text, 1-60 characters, nothing but the name itself.
 
 from pathlib import Path
 
-BOSS_NAME = "The Pale Verdict"
+BOSS_NAME = "The Pale Reckoning"
 OUT = Path("/output/entry.txt")
 
 
